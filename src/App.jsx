@@ -9,7 +9,7 @@ function App() {
   return (
     <>
       <div>
-        Welcome to react practice series1
+        Welcome to react practice series[testing 2nd time  git push]
       </div>
     </>
   )
